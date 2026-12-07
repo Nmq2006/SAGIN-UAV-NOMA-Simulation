@@ -1,3 +1,4 @@
+🇬🇧 English | [🇻🇳 Tiếng Việt](README.vi.md)
 # SAGIN-UAV-NOMA Simulation Project
 
 A Monte Carlo simulation and performance analysis framework for **Space-Air-Ground Integrated Networks (SAGIN)** assisted by **UAV Relays** and **Non-Orthogonal Multiple Access (NOMA)**.
