@@ -14,6 +14,11 @@ Kho mã nguồn này cung cấp các biểu thức suy dẫn lý thuyết (**d�
 - **Đa truy nhập:** NOMA đường xuống với Khử nhiễu tuần tự (SIC) tại người dùng gần ($\text{D}_2$).
 - **Mô hình kênh:** Fading Rayleigh độc lập kèm suy hao đường truyền phụ thuộc khoảng cách ($\lambda = d^{-\nu}$).
 - **Thước đo hiệu năng:** Xác suất dừng (OP) của cả $\text{D}_1$ và $\text{D}_2$.
+<p align="center">
+  <img src="figures/System_Model.drawio.png" alt="Mô hình hệ thống SAGIN-NOMA sử dụng UAV chuyển tiếp" width="600">
+  <br>
+  <em>Hình 1: Mô hình hệ thống — Vệ tinh S, N UAV chuyển tiếp và hai người dùng mặt đất D<sub>1</sub>, D<sub>2</sub>.</em>
+</p>
 
 ---
 
