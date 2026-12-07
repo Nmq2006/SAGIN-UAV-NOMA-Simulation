@@ -19,6 +19,7 @@ This repository provides theoretical derivations (**Closed-form** and **High-SNR
   <br>
   <em>Figure 1: System model — Satellite S, N UAV relays, and two ground users D<sub>1</sub>, D<sub>2</sub>.</em>
 </p>
+
 ---
 
 ## Default Simulation Parameters
