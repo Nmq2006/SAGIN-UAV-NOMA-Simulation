@@ -114,5 +114,6 @@ SAGIN-UAV-NOMA-Simulation/
 
 ## Authors & License
 
-- **Research Topic:** Student Scientific Research (NCKH 2026) — Posts and Telecommunications Institute of Technology (PTIT).
+- **Author:** Nguyen Minh Quan — Faculty of Telecommunications 2, PTIT (Ho Chi Minh City campus).
+- **Research Topic:** Student Scientific Research (NCKH 2026), project code 15-SV-2026-VT2 — Posts and Telecommunications Institute of Technology (PTIT).
 - **License:** Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
