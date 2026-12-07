@@ -14,7 +14,11 @@ This repository provides theoretical derivations (**Closed-form** and **High-SNR
 - **Multiple Access:** Downlink NOMA with Successive Interference Cancellation (SIC) at the near user ($\text{D}_2$).
 - **Channel Model:** Independent Rayleigh fading with distance-dependent path-loss ($\lambda = d^{-\nu}$).
 - **Performance Metric:** Outage Probability (OP) for both $\text{D}_1$ and $\text{D}_2$.
-
+<p align="center">
+  <img src="figures/System_Model.drawio.png" alt="System model of the UAV-assisted NOMA SAGIN" width="600">
+  <br>
+  <em>Figure 1: System model — Satellite S, N UAV relays, and two ground users D<sub>1</sub>, D<sub>2</sub>.</em>
+</p>
 ---
 
 ## Default Simulation Parameters
